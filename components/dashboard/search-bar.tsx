@@ -21,10 +21,10 @@ export function SearchBar({ value, onChange, placeholder }: SearchBarProps) {
           value={value}
           onChange={(e) => onChange(e.target.value)}
           placeholder={placeholder || 'Search hackathons by name, tag, or organizer...'}
-          className="w-full rounded-lg border border-gray-300 bg-white py-2.5 pl-9 pr-4 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="w-full rounded-lg border border-gray-300 dark:border-brand-navy/40 bg-white dark:bg-brand-card py-2.5 pl-9 pr-4 text-sm text-gray-900 dark:text-white placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-brand transition-colors duration-300"
         />
       </div>
-      <button className="flex items-center gap-2 rounded-lg border border-gray-300 bg-white px-3 py-2.5 text-sm text-gray-600 hover:bg-gray-50">
+      <button className="flex items-center gap-2 rounded-lg border border-gray-300 dark:border-brand-navy/40 bg-white dark:bg-brand-card px-3 py-2.5 text-sm text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-brand-navy/20 transition-all duration-300">
         <SlidersHorizontal size={16} />
         Filters
       </button>
