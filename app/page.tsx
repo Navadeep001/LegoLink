@@ -7,7 +7,7 @@ import { Footer } from '@/components/landing/footer';
 
 export default function LandingPage() {
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="flex min-h-screen flex-col bg-white dark:bg-brand-midnight transition-colors duration-300">
       <Navbar />
       <main className="flex-1">
         <Hero />

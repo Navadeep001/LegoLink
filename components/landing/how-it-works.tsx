@@ -25,19 +25,19 @@ const STEPS = [
 
 export function HowItWorks() {
   return (
-    <section id="how-it-works" className="bg-white px-6 py-20">
+    <section id="how-it-works" className="bg-white dark:bg-brand-midnight px-6 py-20 transition-colors duration-300">
       <div className="mx-auto max-w-5xl">
         <div className="text-center">
-          <h2 className="text-3xl font-bold text-gray-900">How LegoLink works</h2>
-          <p className="mt-3 text-gray-600">Four steps from sign-up to submission.</p>
+          <h2 className="text-3xl font-bold text-gray-900 dark:text-white">How LegoLink works</h2>
+          <p className="mt-3 text-gray-600 dark:text-gray-350">Four steps from sign-up to submission.</p>
         </div>
 
-        <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {STEPS.map(({ step, title, description }) => (
-            <div key={step} className="flex flex-col gap-3">
-              <span className="text-4xl font-bold text-blue-100">{step}</span>
-              <h3 className="text-base font-semibold text-gray-900">{title}</h3>
-              <p className="text-sm text-gray-600">{description}</p>
+            <div key={step} className="flex flex-col gap-3 p-5 rounded-xl border border-transparent hover:border-brand-light/20 dark:hover:border-brand-navy/40 hover:bg-slate-50/50 dark:hover:bg-brand-card/30 transition-all duration-300">
+              <span className="text-5xl font-black text-brand/10 dark:text-brand-light/10 select-none tracking-tight">{step}</span>
+              <h3 className="text-base font-semibold text-gray-900 dark:text-white">{title}</h3>
+              <p className="text-sm text-gray-600 dark:text-gray-400">{description}</p>
             </div>
           ))}
         </div>

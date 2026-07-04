@@ -24,20 +24,20 @@ export function HackathonCard({ hackathon }: HackathonCardProps) {
 
   return (
     <Link href={`/hackathons/${hackathon.id}`}>
-      <article className="flex h-full flex-col gap-4 rounded-xl border border-gray-200 bg-white p-5 transition-shadow hover:shadow-md">
+      <article className="flex h-full flex-col gap-4 rounded-xl border border-gray-200 dark:border-brand-navy/35 bg-white dark:bg-brand-card p-5 transition-all hover:shadow-md dark:hover:border-brand/40 duration-300">
         {/* Title + status */}
         <div className="flex items-start justify-between gap-2">
-          <h3 className="text-base font-semibold text-gray-900 leading-snug">{hackathon.title}</h3>
+          <h3 className="text-base font-semibold text-gray-900 dark:text-white leading-snug">{hackathon.title}</h3>
           <Badge variant={STATUS_BADGE_VARIANT[hackathon.status]}>
             {hackathon.status}
           </Badge>
         </div>
 
         {/* Organizer */}
-        <p className="text-sm text-gray-500">{hackathon.organizer}</p>
+        <p className="text-sm text-gray-500 dark:text-gray-400">{hackathon.organizer}</p>
 
         {/* Key details row */}
-        <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs text-gray-500">
+        <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs text-gray-500 dark:text-gray-400">
           <span className="flex items-center gap-1">
             <Calendar size={13} />
             {formatDate(hackathon.registration_deadline)}

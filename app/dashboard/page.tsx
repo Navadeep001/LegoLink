@@ -55,7 +55,7 @@ export default function DashboardPage() {
   if (authLoading) return null;
 
   return (
-    <div className="flex min-h-screen flex-col bg-gray-50">
+    <div className="flex min-h-screen flex-col bg-slate-50 dark:bg-brand-midnight transition-colors duration-300">
       <AppNavbar />
 
       <main className="mx-auto w-full max-w-7xl flex-1 px-6 py-8">
@@ -70,18 +70,18 @@ export default function DashboardPage() {
           {/* Main content area — hackathon grid */}
           <div className="flex-1 min-w-0">
             <div className="mb-4 flex items-center justify-between">
-              <h2 className="text-lg font-semibold text-gray-900">
+              <h2 className="text-lg font-semibold text-gray-900 dark:text-white">
                 Upcoming Hackathons
-                <span className="ml-2 text-sm font-normal text-gray-400">
+                <span className="ml-2 text-sm font-normal text-gray-400 dark:text-gray-550">
                   ({filteredHackathons.length} found)
                 </span>
               </h2>
             </div>
 
             {filteredHackathons.length === 0 ? (
-              <div className="flex flex-col items-center gap-2 rounded-xl border border-dashed border-gray-300 bg-white py-16 text-center">
-                <p className="text-sm font-medium text-gray-600">No hackathons match your search.</p>
-                <p className="text-xs text-gray-400">Try a different keyword or clear the filter.</p>
+              <div className="flex flex-col items-center gap-2 rounded-xl border border-dashed border-gray-300 dark:border-brand-navy/50 bg-white dark:bg-brand-card py-16 text-center">
+                <p className="text-sm font-medium text-gray-605 dark:text-gray-300">No hackathons match your search.</p>
+                <p className="text-xs text-gray-400 dark:text-gray-500">Try a different keyword or clear the filter.</p>
               </div>
             ) : (
               <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
